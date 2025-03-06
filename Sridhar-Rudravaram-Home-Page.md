@@ -1,5 +1,7 @@
 Welcome to the Rudravaram.github.io wiki!
 
+With a strong background in leading quality assurance and engineering teams, combined with a deep understanding of quality management practices, I am confident in my ability to make a meaningful impact at any organization that I am accepted.
+
 Here is a Brief Of my Work
 
 [Rabbit Hole of Securities](https://rudravaram.github.io/Rabbit%20Hole%20Of%20Securities.html)
