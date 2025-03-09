@@ -10,5 +10,9 @@ This is a Deep dive into the Rabbit Hole into Personal, IT, and Application Secu
 
 
 [QAOps - Quality Assurance in Software Delivery Pipelines](https://rudravaram.github.io/QAOps%20-%20Quality%20Assurance%20in%20Software%20Delivery%20Pipelines.html)
-QAOps (Quality Assurance Operations) integrating the Quality Assurance processes in the DevOps practices along with securities to enhance software quality and delivery speed... This Model is ever changing and its only 75-80% complete - More details would be added soon.
+This is a deep dive into QAOps (Quality Assurance Operations) integrating the Quality Assurance processes in the DevOps practices along with securities to enhance software quality and delivery speed... This Model is ever changing and its only 75-80% complete - More details would be added soon.
     <a href="https://bra.in/3jbxZB" target="_blank"><img src="https://github.com/user-attachments/assets/a733c6e6-8f5a-4095-a816-a72118bf37ad" alt="Landscape Image 2"></a>
+
+
+[PACT Testing, or Consumer-Driven Contract Testing](https://github.com/Rudravaram/PACT_testing)
+This is a Deep dive into the Key Concepts, Workflow Benefits and Implementation along with an example in JavaScript using pact-js library for PACT Testing...
