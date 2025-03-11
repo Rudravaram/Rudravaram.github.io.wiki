@@ -8,7 +8,7 @@ And the impact on software quality was substantial. The 2023 State of Quality As
 
 As software development continues to evolve, so do QAOps tools and frameworks. This article would help you stay ahead in the competitive market. Scroll to dive deeper.
 
-Here's a Landscape of how the world looks like - https://bra.in/3jbxZB (For the optimal experience, I would recommend using a desktop browser, specifically Microsoft Edge.)
+Here's a Landscape of how the world looks like - <a href="https://bra.in/3jbxZB" target="_blank">Brain Visualization </a> (For the optimal experience, I would recommend using a desktop browser, specifically Microsoft Edge.)
 
 Please note: This Model is ever changing and its only 75-80% complete - More details would be added soon.
 <a href="https://bra.in/3jbxZB" target="_blank"><img class="th34-size" src="https://github.com/user-attachments/assets/a733c6e6-8f5a-4095-a816-a72118bf37ad" alt="Landscape Image 1"></a>
