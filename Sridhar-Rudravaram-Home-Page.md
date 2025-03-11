@@ -16,3 +16,5 @@ This is a deep dive into QAOps (Quality Assurance Operations) integrating the Qu
 
 [PACT Testing, or Consumer-Driven Contract Testing](https://github.com/Rudravaram/PACT_testing)
 This is a Deep dive into the Key Concepts, Workflow Benefits and Implementation along with an example in JavaScript using pact-js library for PACT Testing...
+    <a href="https://bra.in/3jYYQA" target="_blank"><img src="https://github.com/user-attachments/assets/a6f0cbde-b8cc-405d-be87-a4d74ecfdfd7" alt="Landscape Image 2"></a>
+
