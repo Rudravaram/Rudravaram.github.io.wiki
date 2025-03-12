@@ -1,6 +1,5 @@
 # Rudravaram Sridhar Chakravarthy 
 > Technology Leadership - Quality Engineering
-
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/)
 
 ## Highly experienced and results-driven professional with over 20 years of proven success in leading high-performing teams and driving innovation within the financial and concierge services sector.
