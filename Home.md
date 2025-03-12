@@ -3,9 +3,9 @@ Welcome to the Rudravaram Wiki!
 With extensive experience in leading quality assurance and engineering teams, coupled with a comprehensive understanding of quality management practices, I am confident in my ability to drive meaningful contributions to any organization I have the opportunity to join.
 
 # Here is a Brief Of my Work
-1. [Rabbit Hole of Securities](#Rabbit)
+1. [Rabbit Hole of Securities](#Rabbit_Hole_of_Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality_Assurance_in_Software_Delivery_Pipelines)
-3. [PACT Testing, or Consumer-Driven Contract Testing](#PACT Testing, or Consumer-Driven Contract Testing)
+3. [PACT Testing, or Consumer-Driven Contract Testing](#PACT_Testing_or_Consumer-Driven_Contract_Testing)
 
 ### Rabbit Hole of Securities
 [#Rabbit Hole of Securities](https://rudravaram.github.io/Rabbit%20Hole%20Of%20Securities.html)
