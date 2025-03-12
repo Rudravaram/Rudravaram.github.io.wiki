@@ -15,7 +15,7 @@ Track record of spearheading development and deployment of cutting-edge technolo
 
 ## Professional Experience
 | **Organization** | **Location** | **Designation** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Lloyds Banking (Lloyds Banking Group plc) | London, UK | Quality Engineering Chapter Lead / Sr. Manager | 
 | Ten Group (Ten Lifestyle Group plc) | London, UK | Head of Quality Assurance / Test Manager | 
 | Cognizant Technology Solutions Corp. | India, USA & UK | Sr. Associate (Quality Engineering & Assurance Testing Services) | 
