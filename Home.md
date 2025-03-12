@@ -6,8 +6,8 @@
 ## Areas of Expertise
 
 | First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| --- | --- |
+| Content Cell  Content Cell  | Content Cell  Content Cell  |
 | Content Cell  | Content Cell  |
 
 # Here is a brief of my works
