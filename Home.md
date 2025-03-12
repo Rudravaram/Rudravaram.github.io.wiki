@@ -5,11 +5,11 @@
 
 ## Areas of Expertise
 
-| **Information type** | **Description** |
- — — | — -
-| info one | this is the first part of the description element of the table |
-| info two | this is the second part of the description element of the table |
-| info three | this is the third part of the description element of the table |
+|| **Information type** || **Description** ||
+ — — || — -
+|| info one || this is the first part of the description element of the table ||
+|| info two || this is the second part of the description element of the table ||
+|| info three || this is the third part of the description element of the table ||
 
 # Here is a brief of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
