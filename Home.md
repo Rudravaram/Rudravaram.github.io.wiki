@@ -1,4 +1,5 @@
-# Rudravaram Sridhar Chakravarthy (Strategic Leader - Quality Engineering)
+# Rudravaram Sridhar Chakravarthy 
+> Strategic Leader - Quality Engineering
 
 ## Highly experienced and results-driven professional with over 20 years of proven success in leading high-performing teams and driving innovation within the financial and concierge services sector.
 Track record of spearheading development and deployment of cutting-edge technology solutions with keen focus on enhancing system performance, scalability, and security across organizations. Demonstrated expertise in managing large-scale, complex projects, fostering collaborative culture, and aligning engineering initiatives with business objectives to deliver robust, client-centric solutions. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
