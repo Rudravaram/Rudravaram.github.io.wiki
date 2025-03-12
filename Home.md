@@ -3,7 +3,14 @@
 ## Highly experienced and results-driven professional with over 20 years of proven success in leading high-performing teams and driving innovation within the financial and concierge services sector.
 ### Track record of spearheading development and deployment of cutting-edge technology solutions with keen focus on enhancing system performance, scalability, and security across organizations. Demonstrated expertise in managing large-scale, complex projects, fostering collaborative culture, and aligning engineering initiatives with business objectives to deliver robust, client-centric solutions. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
 
-# Here is a Brief Of my Work
+## Areas of Expertise
+| **Information type** | **Description** |
+ — — | — -
+| info one | this is the first part of the description element of the table |
+| info two | this is the second part of the description element of the table |
+| info three | this is the third part of the description element of the table |
+
+# Here is a brief of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
 3. [PACT Testing, or Consumer-Driven Contract Testing](#PACT-Testing-or-Consumer-Driven-Contract-Testing)
