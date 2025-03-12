@@ -4,7 +4,7 @@
 ### Track record of spearheading development and deployment of cutting-edge technology solutions with keen focus on enhancing system performance, scalability, and security across organizations. Demonstrated expertise in managing large-scale, complex projects, fostering collaborative culture, and aligning engineering initiatives with business objectives to deliver robust, client-centric solutions. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
 
 ## Areas of Expertise
-| . | . | . |
+|  |  |  |
 | --- | --- | --- |
 | • Strategic Planning and Management | • Test Planning & Execution | • Test Data Compliance Management | 
 | • Service Design & Implementation | • Risk Management & Mitigation | • Technology Systems & Solutions | 
