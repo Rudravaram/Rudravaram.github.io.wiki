@@ -14,11 +14,11 @@ Track record of spearheading development and deployment of cutting-edge technolo
 | • IT Consulting & Presentation | • Application Security Advocate | • Team Building & Mentoring | 
 
 ## Professional Experience
-| **Organization** | **Location** | **Work Duration** | **Designation** |
+| **Organization** | **Location** | **Designation** |
 | --- | --- | --- | --- |
-| Lloyds Banking (Lloyds Banking Group plc) | London, UK | 03/2020 – 08/2024 | Quality Engineering Chapter Lead / Sr. Manager | 
-| Ten Group (Ten Lifestyle Group plc) | London, UK | 01/2017 – 07/2019 | Head of Quality Assurance / Test Manager | 
-| Cognizant Technology Solutions Corp. | India, USA & UK | 04/2004 – 06/2016 | Sr. Associate (Quality Engineering & Assurance Testing Services) | 
+| Lloyds Banking (Lloyds Banking Group plc) | London, UK | Quality Engineering Chapter Lead / Sr. Manager | 
+| Ten Group (Ten Lifestyle Group plc) | London, UK | Head of Quality Assurance / Test Manager | 
+| Cognizant Technology Solutions Corp. | India, USA & UK | Sr. Associate (Quality Engineering & Assurance Testing Services) | 
 
 # Here is a brief of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
