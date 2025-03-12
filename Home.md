@@ -14,7 +14,7 @@ Track record of spearheading development and deployment of cutting-edge technolo
 | • IT Consulting & Presentation | • Application Security Advocate | • Team Building & Mentoring | 
 
 ## Professional Experience
-| Organization | Location | Work Duration | Designation |
+| **Organization** | **Location** | **Work Duration** | **Designation** |
 | --- | --- | --- | --- |
 | Lloyds Banking (Lloyds Banking Group plc) | London, UK | 03/2020 – 08/2024 | Quality Engineering Chapter Lead / Sr. Manager | 
 | Ten Group (Ten Lifestyle Group plc) | London, UK | 01/2017 – 07/2019 | Head of Quality Assurance / Test Manager | 
