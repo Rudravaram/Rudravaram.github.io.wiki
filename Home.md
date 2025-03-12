@@ -5,7 +5,6 @@
 
 ## Areas of Expertise
 
-| First Header  | Second Header | Third Header |
 | --- | --- | --- |
 | • Strategic Planning and Management | • Test Planning & Execution | • Test Data Compliance Management | 
 | • Service Design & Implementation | • Risk Management & Mitigation | • Technology Systems & Solutions | 
