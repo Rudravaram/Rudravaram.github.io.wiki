@@ -1,6 +1,6 @@
 Welcome to the Rudravaram Wiki!
 
-With a strong background in leading quality assurance and engineering teams, combined with a deep understanding of quality management practices, I am confident in my ability to make a meaningful impact at any organization that I am accepted.
+With extensive experience in leading quality assurance and engineering teams, coupled with a comprehensive understanding of quality management practices, I am confident in my ability to drive meaningful contributions to any organization I have the opportunity to join.
 
 Here is a Brief Of my Work
 
