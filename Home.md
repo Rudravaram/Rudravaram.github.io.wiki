@@ -4,10 +4,10 @@ With extensive experience in leading quality assurance and engineering teams, co
 
 # Here is a Brief Of my Work
 1. [Rabbit Hole of Securities](#Rabbit_Hole_of_Securities)
-2. [Topic subtitle](#Topic-subtitle-1)
+2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps - Quality Assurance in Software Delivery Pipelines)
 3. [Topic subsubtitle](#Topic-subtitle-2)
 
-[#Rabbit Hole of Securities](https://rudravaram.github.io/Rabbit%20Hole%20Of%20Securities.html)
+[Rabbit Hole of Securities](https://rudravaram.github.io/Rabbit%20Hole%20Of%20Securities.html)
 This is a Deep dive into the Rabbit Hole into Personal, IT, and Application Securities that I have deeply incorporated this thought process in the teams I have been working with... Note This Model is ever changing and its only 75-80% complete - More details would be added soon.
    <a href="https://bra.in/4pKzRr" target="_blank"><img src="https://github.com/user-attachments/assets/9938ff81-c780-4612-b22b-a553c8b2465a" alt="Landscape Image 1"></a>
 
