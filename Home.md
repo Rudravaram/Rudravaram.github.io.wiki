@@ -5,10 +5,12 @@
 
 ## Areas of Expertise
 
-| First Header  | Second Header |
-| --- | --- |
-| Content Cell  Content Cell  | Content Cell  Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header | Third Header |
+| --- | --- | --- |
+| • Strategic Planning and Management | • Test Planning & Execution | • Test Data Compliance Management | 
+| • Service Design & Implementation | • Risk Management & Mitigation | • Technology Systems & Solutions | 
+| • Budget Planning & IT Management | • Agile, Waterfall & PRINCE2 Certified | • Business Intelligence Analysis | 
+| • IT Consulting & Presentation | • Application Security Advocate | • Team Building & Mentoring | 
 
 # Here is a brief of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
