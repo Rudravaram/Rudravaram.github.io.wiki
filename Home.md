@@ -20,7 +20,7 @@ Track record of spearheading development and deployment of cutting-edge technolo
 | Ten Group (Ten Lifestyle Group plc) | London, UK | Head of Quality Assurance / Test Manager | 
 | Cognizant Technology Solutions Corp. | India, USA & UK | Sr. Associate (Quality Engineering & Assurance Testing Services) | 
 
-# Here is a brief of my works
+# Here is a brief of my works (snippets)
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
 3. [PACT Testing, or Consumer-Driven Contract Testing](#PACT-Testing-or-Consumer-Driven-Contract-Testing)
