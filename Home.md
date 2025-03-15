@@ -1,7 +1,9 @@
 # Rudravaram Sridhar Chakravarthy 
 > Technology Leadership - Quality Engineering
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/)
-https://github.com/user-attachments/assets/b46b89e2-dc69-4f36-8f13-bbc0d8983032
+
+    <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/b46b89e2-dc69-4f36-8f13-bbc0d8983032" alt="Landscape Image 2"></a>
+
 ## Highly experienced and results-driven professional with over 20 years of proven success in leading high-performing teams and driving innovation within the financial and concierge services sector.
 Track record of spearheading development and deployment of cutting-edge technology solutions with keen focus on enhancing system performance, scalability, and security across organizations. Demonstrated expertise in managing large-scale, complex projects, fostering collaborative culture, and aligning engineering initiatives with business objectives to deliver robust, client-centric solutions. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
 
