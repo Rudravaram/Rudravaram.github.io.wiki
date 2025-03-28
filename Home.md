@@ -12,9 +12,9 @@ Track record of spearheading development and deployment of cutting-edge technolo
 |  |  |  |
 | --- | --- | --- |
 | • Strategic Planning and Management | • Test Planning & Execution | • Test Data Compliance Management | 
-| • Service Design & Implementation | • Risk Management & Mitigation | • Technology Systems & Solutions | 
+| • Application Security Advocate & Enactment | • Risk Management & Mitigation | • New Technology Systems & Solutions | 
 | • Budget Planning & IT Management | • Agile, Waterfall & PRINCE2 Certified | • Business Intelligence Analysis | 
-| • IT Consulting & Presentation | • Application Security Advocate & Enactment | • Team Building & Mentoring | 
+| • IT Consulting & Presentation | • Service Design & Implementation | • Team Building & Mentoring | 
 
 ## Professional Experience
 | **Organization** | **Location** | **Designation** |
