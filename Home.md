@@ -2,10 +2,11 @@
 > Technology Leadership - Quality Engineering
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/)
 
-## Highly experienced and results-driven professional with over 20 years of proven success in leading high-performing teams and driving innovation within the financial and concierge services sector.
-Track record of spearheading development and deployment of cutting-edge technology solutions with keen focus on enhancing system performance, scalability, and security across organizations. Demonstrated expertise in managing large-scale, complex projects, fostering collaborative culture, and aligning engineering initiatives with business objectives to deliver robust, client-centric solutions. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
+## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability. 
 
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55dee27e-88d3-44aa-ba23-db6f268450b9" alt="Landscape Image 2"></a>
+Proven in managing $50M+ projects, aligning engineering with business goals to deliver client-centric solutions. Skilled in turning complex challenges into growth opportunities, boosting team productivity by 15% and reducing project delivery time by 10%. Instrumental in transforming complex challenges into growth opportunities, whilst consistently exceeding operational goals and elevating company's technical standards.
+
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/087098e9-5aab-47e5-958d-dc646374d448" alt="Landscape Image 2"></a>
 
 
 ## Areas of Expertise
