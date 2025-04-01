@@ -26,7 +26,7 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 # Here is a brief of my works (snippets)
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
-3. [PII aka Personally Identifiable Information](PII-aka-Personally-Identifiable-Information)
+3. [PII aka Personally Identifiable Information](#PII-aka-Personally-Identifiable-Information)
 4. [PACT Testing, or Consumer-Driven Contract Testing](#PACT-Testing-or-Consumer-Driven-Contract-Testing)
 
 ### Rabbit Hole of Securities
@@ -35,12 +35,12 @@ This is a Deep dive into the Rabbit Hole into Personal, IT, and Application Secu
    <a href="https://bra.in/4pKzRr" target="_blank"><img src="https://github.com/user-attachments/assets/9938ff81-c780-4612-b22b-a553c8b2465a" alt="Securities"></a>
 
 ### QAOps - Quality Assurance in Software Delivery Pipelines
-[QAOps - Quality Assurance in Software Delivery Pipelines](https://rudravaram.github.io/QAOps%20-%20Quality%20Assurance%20in%20Software%20Delivery%20Pipelines.html)(#QAOps-Quality_Assurance_in_Software_Delivery_Pipelines)
+[QAOps - Quality Assurance in Software Delivery Pipelines](https://rudravaram.github.io/QAOps%20-%20Quality%20Assurance%20in%20Software%20Delivery%20Pipelines.html)(QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
 This is a deep dive into QAOps (Quality Assurance Operations) integrating the Quality Assurance processes in the DevOps practices along with securities to enhance software quality and delivery speed... This Model is ever changing and its only 75-80% complete - More details would be added soon.
     <a href="https://bra.in/3jbxZB" target="_blank"><img src="https://github.com/user-attachments/assets/a733c6e6-8f5a-4095-a816-a72118bf37ad" alt="QAOps"></a>
 
 ### PII aka Personally Identifiable Information
-Your [Personally Identifiable Information](https://rudravaram.github.io/Personally%20Identifiable%20Information%20aka%20PII.html) 🪪 has always been a critical topic, especially as technology evolves. The ways we collect, store, and protect data have grown increasingly complex, making it vital to treat PII like a prized asset in the digital world 🧾..
+Your [Personally Identifiable Information](https://rudravaram.github.io/Personally%20Identifiable%20Information%20aka%20PII.html) (PII-aka-Personally-Identifiable-Information) 🪪 has always been a critical topic, especially as technology evolves. The ways we collect, store, and protect data have grown increasingly complex, making it vital to treat PII like a prized asset in the digital world 🧾..
 This involves ensuring that the data is handled responsibly at every stage of its lifecycle—right from collection to storage and potential sharing.
 Moreover, knowing where the data is stored 🏬 at all times is crucial to mitigate risks and maintain control over it.
 <a href="https://bra.in/3jgegr" target="_blank"><img src="https://github.com/user-attachments/assets/259cae7d-26cf-46bd-a664-26621e5415c5" alt="PII"></a>
