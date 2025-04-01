@@ -2,7 +2,7 @@
 > Technology Leadership - Quality Engineering
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/)
 
-## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering Application Security. 
+## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
 
 Proven success in managing large-scale projects exceeding $50 million, effectively aligning engineering initiatives with strategic business objectives to deliver client-focused solutions. Demonstrated ability to transform intricate challenges into opportunities for growth, driving a 15% increase in team productivity and a 10% reduction in project delivery time. Consistently recognized for surpassing operational targets while raising organizational technical standards and fostering innovation.
 
