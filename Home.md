@@ -6,7 +6,7 @@
 
 Proven success in managing large-scale projects exceeding $50 million, effectively aligning engineering initiatives with strategic business objectives to deliver client-focused solutions. Demonstrated ability to transform intricate challenges into opportunities for growth, driving a 15% increase in team productivity and a 10% reduction in project delivery time. Consistently recognized for surpassing operational targets while raising organizational technical standards and fostering innovation.
 
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/087098e9-5aab-47e5-958d-dc646374d448" alt="Landscape Image 2"></a>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/edbaa039-36a3-4c6c-badc-027c68360358" alt="Landscape Image 2"></a>
 
 ## Areas of Expertise
 |  |  |  |
