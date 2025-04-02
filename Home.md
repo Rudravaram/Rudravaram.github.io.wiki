@@ -40,7 +40,7 @@ This is a deep dive into QAOps (Quality Assurance Operations) integrating the Qu
     <a href="https://bra.in/3jbxZB" target="_blank"><img src="https://github.com/user-attachments/assets/a733c6e6-8f5a-4095-a816-a72118bf37ad" alt="QAOps"></a>
 
 ### PII aka Personally Identifiable Information
-Your [Personally Identifiable Information](https://rudravaram.github.io/Personally%20Identifiable%20Information%20aka%20PII.html) (PII-aka-Personally-Identifiable-Information) 🪪 has always been a critical topic, especially as technology evolves. The ways we collect, store, and protect data have grown increasingly complex, making it vital to treat PII like a prized asset in the digital world 🧾..
+Your [Personally Identifiable Information](https://rudravaram.github.io/Personally%20Identifiable%20Information%20aka%20PII.html) 🪪 has always been a critical topic, especially as technology evolves. The ways we collect, store, and protect data have grown increasingly complex, making it vital to treat PII like a prized asset in the digital world 🧾..
 This involves ensuring that the data is handled responsibly at every stage of its lifecycle—right from collection to storage and potential sharing.
 Moreover, knowing where the data is stored 🏬 at all times is crucial to mitigate risks and maintain control over it.
 <a href="https://bra.in/3jgegr" target="_blank"><img src="https://github.com/user-attachments/assets/259cae7d-26cf-46bd-a664-26621e5415c5" alt="PII"></a>
