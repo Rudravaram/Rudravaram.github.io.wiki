@@ -9,12 +9,7 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/edbaa039-36a3-4c6c-badc-027c68360358" alt="Landscape Image 2"></a>
 
 ## Areas of Expertise
-|  |  |  |
-| --- | --- | --- |
-| • Strategic Planning and Management | • Test Planning & Execution | • Test Data Compliance Management | 
-| • Application Security Advocate & Enactment | • Risk Management & Mitigation | • New Technology Systems & Solutions | 
-| • Budget Planning & IT Management | • Agile, Waterfall & PRINCE2 Certified | • Business Intelligence Analysis | 
-| • IT Consulting & Presentation | • Service Design & Implementation | • Team Building & Mentoring | 
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55cb7b6c-23b7-48e0-aa84-742ccb43b25c" alt="Landscape Image 2"></a>
 
 ## Professional Experience
 | **Organization** | **Location** | **Designation** |
