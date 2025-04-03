@@ -1,5 +1,5 @@
 # Rudravaram Sridhar Chakravarthy 
-> Technology Leadership - Quality Engineering
+> Quality Engineering CHAPS Lead | Expert in Testing, Strategizing, Security and Risk Mitigation | 
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/)
 
 ## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
