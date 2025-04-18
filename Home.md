@@ -1,6 +1,7 @@
 # Rudravaram Sridhar Chakravarthy 
 > Quality Engineering Chapter Lead | Expert in Testing, Strategizing, Security and Risk Mitigation | 
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/) 
+
 > [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience] (Professional-Experience)
 
 ## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
@@ -10,12 +11,12 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/ad9bc5e4-63e5-4af4-8d9d-3ec593bba86f" alt="Landscape Image 2" width="60%" height="60%"></a>
 </p>
 
-## Areas of Expertise [Areas of Expertise]
-<p align="center"><a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55cb7b6c-23b7-48e0-aa84-742ccb43b25c" alt="Landscape Image 2" width="60%" height="60%"></a>
+## Areas of Expertise 
+<p align="center"> [Areas of Expertise] <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55cb7b6c-23b7-48e0-aa84-742ccb43b25c" alt="Landscape Image 2" width="60%" height="60%"></a>
 </p> 
 
-## Professional Experience [Professional Experience]
-<p align="center"> <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5c128d0f-6561-4f55-9611-54bf53730e50" alt="Landscape Image 2" width="60%" height="60%"></a></p>
+## Professional Experience 
+<p align="center"> [Professional Experience] <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5c128d0f-6561-4f55-9611-54bf53730e50" alt="Landscape Image 2" width="60%" height="60%"></a></p>
 
 # Here is a brief of my works (snippets)
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
