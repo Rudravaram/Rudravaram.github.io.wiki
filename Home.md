@@ -18,7 +18,7 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 
 ## Professional Experience 
 <p align="center"> 
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5c128d0f-6561-4f55-9611-54bf53730e50" alt="Landscape Image 2" width="80%" height="80%"></a></p>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/90ff96a2-0f95-4154-8d06-9251d4b067de" alt="Landscape Image 2" width="80%" height="80%"></a></p>
 
 # Here is a brief of my works (snippets)
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
