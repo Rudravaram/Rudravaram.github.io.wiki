@@ -6,15 +6,15 @@
 
 Proven success in managing large-scale projects exceeding $50 million, effectively aligning engineering initiatives with strategic business objectives to deliver client-focused solutions. Demonstrated ability to transform intricate challenges into opportunities for growth, driving a 15% increase in team productivity and a 10% reduction in project delivery time. Consistently recognized for surpassing operational targets while raising organizational technical standards and fostering innovation.
 <p align="center">
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/ad9bc5e4-63e5-4af4-8d9d-3ec593bba86f" alt="Landscape Image 2" width="80%" height="80%"></a>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/ad9bc5e4-63e5-4af4-8d9d-3ec593bba86f" alt="Landscape Image 2" width="60%" height="60%"></a>
 </p>
 ## Areas of Expertise
 <p align="center">
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55cb7b6c-23b7-48e0-aa84-742ccb43b25c" alt="Landscape Image 2" width="80%" height="80%"></a>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/55cb7b6c-23b7-48e0-aa84-742ccb43b25c" alt="Landscape Image 2" width="50%" height="50%"></a>
 </p>
 ## Professional Experience
 <p align="center">
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5c128d0f-6561-4f55-9611-54bf53730e50" alt="Landscape Image 2" width="80%" height="80%"></a>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5c128d0f-6561-4f55-9611-54bf53730e50" alt="Landscape Image 2" width="50%" height="50%"></a>
 </p>
 
 # Here is a brief of my works (snippets)
