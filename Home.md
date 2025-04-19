@@ -2,7 +2,7 @@
 > Quality Engineering Chapter Lead | Expert in Testing, Strategizing, Security and Risk Mitigation | 
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/) 
 
-> [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience)
+> [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience) | [Here is a brief of my works (snippets)] (#Here-is-a-brief-of-my-works-(snippets))
 
 ## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
 
