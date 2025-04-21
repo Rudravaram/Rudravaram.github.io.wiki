@@ -2,7 +2,7 @@
 > Quality Engineering Chapter Lead | Expert in Testing, Strategizing, Security and Risk Mitigation | 
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/) 
 
-> [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience) | [Here is a snapshot on Some of my works](#Here-is-a-snapshot-on-Some-of-my-works)
+> [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience) | [Snapshot on Some of my works](#Snapshot-on-Some-of-my-works)
 
 ## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
 
@@ -20,7 +20,7 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 <p align="center"> 
 <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/427516a9-0071-4496-b9a3-49f45d5ff06f" alt="Landscape Image 2" width="80%" height="80%"></a></p>
 
-# Here is a snapshot on Some of my works
+# Snapshot on Some of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
 3. [PII aka Personally Identifiable Information](#PII-aka-Personally-Identifiable-Information)
