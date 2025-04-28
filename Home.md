@@ -46,10 +46,10 @@ Moreover, knowing where the data is stored 🏬 at all times is crucial to mitig
 ### Application Defect Classification
 [Application Defect Classification](https://rudravaram.github.io/Application%20Defect%20Classification.html) involves Identifying bugs or defects in IT applications is a vital task for QA professionals, ensuring applications run smoothly and minimizing user impact. This involves:
 
-####- Recognizing and Marking Defects:
+#### Recognizing and Marking Defects:
   - Accurately documenting specifics like where and how a defect occurs, and evaluating its impact on the application and users.
 
-####- Key Actions for Prevention:
+#### Key Actions for Prevention:
   - Defect Classification: Categorizing defects by type, severity, and affected application area.
   - Root Cause Analysis: Investigating the underlying cause to address it effectively, reducing future occurrences.
     <a href="https://bra.in/3jMKdP" target="_blank"><img src="https://github.com/user-attachments/assets/db8b96c5-8cbb-4bb6-8ab7-fcf43f7c9a97" alt="PACT Testing"></a>
