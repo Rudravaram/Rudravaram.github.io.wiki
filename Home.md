@@ -48,8 +48,8 @@ Moreover, knowing where the data is stored 🏬 at all times is crucial to mitig
 ####- Recognizing and Marking Defects:
   - Accurately documenting specifics like where and how a defect occurs, and evaluating its impact on the application and users.
 ####- Key Actions for Prevention:
-  - Defect Classification:* Categorizing defects by type, severity, and affected application area.
-  - *Root Cause Analysis:* Investigating the underlying cause to address it effectively, reducing future occurrences.
+  - Defect Classification: Categorizing defects by type, severity, and affected application area.
+  - Root Cause Analysis: Investigating the underlying cause to address it effectively, reducing future occurrences.
     <a href="https://bra.in/3jMKdP" target="_blank"><img src="https://github.com/user-attachments/assets/db8b96c5-8cbb-4bb6-8ab7-fcf43f7c9a97" alt="PACT Testing"></a>
 
 
