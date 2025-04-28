@@ -24,7 +24,8 @@ Proven success in managing large-scale projects exceeding $50 million, effective
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
 2. [QAOps - Quality Assurance in Software Delivery Pipelines](#QAOps-Quality-Assurance-in-Software-Delivery-Pipelines)
 3. [PII aka Personally Identifiable Information](#PII-aka-Personally-Identifiable-Information)
-4. [PACT Testing, or Consumer-Driven Contract Testing](#PACT-Testing-or-Consumer-Driven-Contract-Testing)
+4. [Application Defect Classification](#Application-Defect-Classification)
+5. [PACT Testing, or Consumer-Driven Contract Testing](#PACT-Testing-or-Consumer-Driven-Contract-Testing)
 
 ### Rabbit Hole of Securities
 [Rabbit Hole of Securities](https://rudravaram.github.io/Rabbit%20Hole%20Of%20Securities.html)
@@ -41,6 +42,15 @@ Your [Personally Identifiable Information](https://rudravaram.github.io/Personal
 This involves ensuring that the data is handled responsibly at every stage of its lifecycle—right from collection to storage and potential sharing.
 Moreover, knowing where the data is stored 🏬 at all times is crucial to mitigate risks and maintain control over it.
 <a href="https://bra.in/3jgegr" target="_blank"><img src="https://github.com/user-attachments/assets/259cae7d-26cf-46bd-a664-26621e5415c5" alt="PII"></a>
+
+### Application Defect Classification
+[Application Defect Classification](https://rudravaram.github.io/Application%20Defect%20Classification.html) involves Identifying bugs or defects in IT applications is a vital task for QA professionals, ensuring applications run smoothly and minimizing user impact. This involves:
+####- Recognizing and Marking Defects:
+  - Accurately documenting specifics like where and how a defect occurs, and evaluating its impact on the application and users.
+####- Key Actions for Prevention:
+  - Defect Classification:* Categorizing defects by type, severity, and affected application area.
+  - *Root Cause Analysis:* Investigating the underlying cause to address it effectively, reducing future occurrences.
+    <a href="https://bra.in/3jMKdP" target="_blank"><img src="https://github.com/user-attachments/assets/db8b96c5-8cbb-4bb6-8ab7-fcf43f7c9a97" alt="PACT Testing"></a>
 
 
 ### PACT Testing, or Consumer-Driven Contract Testing
