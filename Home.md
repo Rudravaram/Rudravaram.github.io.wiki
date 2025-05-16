@@ -1,5 +1,5 @@
 # Rudravaram Sridhar Chakravarthy 
-> Quality Engineering Lead | Expert Test Strategizing, Application Security Champion & Risk Mitigation Specialist | 
+> Quality Engineering Lead | Expert Test Strategizing, Application Security Champion & Specialist Risk Mitigation | 
 > [LinkedIN](https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/) 
 
 > [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience) | [Snapshot on Some of my works](#Snapshot-on-Some-of-my-works)
