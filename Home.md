@@ -4,9 +4,14 @@
 
 > [Areas of Expertise](#Areas-of-Expertise) | [Professional Experience](#Professional-Experience) | [Snapshot on Some of my works](#Snapshot-on-Some-of-my-works)
 
-## Results-driven leader with 20+ years in the financial and concierge services sector, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
+## Results-driven Accomplished QA leader with 20+ years of experience building and scaling high-performing quality assurance functions across financial services and concierge industries, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
 
-Proven success in managing large-scale projects exceeding $50 million, effectively aligning engineering initiatives with strategic business objectives to deliver client-focused solutions. Demonstrated ability to transform intricate challenges into opportunities for growth, driving a 15% increase in team productivity and a 10% reduction in project delivery time. Consistently recognized for surpassing operational targets while raising organizational technical standards and fostering innovation.
+At Lloyds Banking Group, led seven cross-functional feature teams, improving test efficiency by 15%, expanding capabilities in mobile and API testing by 20%, and reducing security vulnerabilities by 30% through QAOps integration, rigorous risk assessment, and continuous improvement initiatives.
+
+Formerly Head of QA/Test Manager at Ten Lifestyle Group, where I increased application availability from 55% to 90% and reduced manual testing by 40% by implementing an Agile delivery model with hybrid automation. Known for combining deep technical expertise in Agile, DevOps, and Waterfall QA methodologies with strategic leadership, data-driven decision-making, and a strong focus on measurable quality outcomes.
+
+Certified in Cloud Practitioner (AWS and GCP), and PRINCE2® Practitioner, with proven success in aligning QA strategy to business objectives, managing multimillion-pound budgets, and fostering collaborative, resilient teams committed to compliance, performance, and customer satisfaction.
+
 <p align="center">
 <a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/ad9bc5e4-63e5-4af4-8d9d-3ec593bba86f" alt="Landscape Image 2" width="80%" height="80%"></a>
 </p>
