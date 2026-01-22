@@ -23,7 +23,7 @@ Certified in Cloud Practitioner (AWS and GCP), and PRINCE2® Practitioner, with 
 
 ## Professional Experience 
 <p align="center"> 
-<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/5f9f8576-ff35-4db9-9250-b5092cb26a3d" alt="Landscape Image 2" width="80%" height="80%"></a></p>
+<a href="https://www.linkedin.com/in/sridhar-chakravarthy-rudravaram-prince2-a0b82722/" target="_blank"><img src="https://github.com/user-attachments/assets/511f8c37-a0b7-4d9c-8c94-9358cc03d6ee" alt="Landscape Image 2" width="80%" height="80%"></a></p>
 
 # Snapshot on Some of my works
 1. [Rabbit Hole of Securities](#Rabbit-Hole-of-Securities)
