@@ -6,7 +6,9 @@
 
 ## Results-driven Accomplished QA leader with 20+ years of experience building and scaling high-performing quality assurance functions across financial services and concierge industries, driving 30% improvement in system performance and 25% increase in scalability and bolstering application security. 
 
-At Lloyds Banking Group, led seven cross-functional feature teams, improving test efficiency by 15%, expanding capabilities in mobile and API testing by 20%, and reducing security vulnerabilities by 30% through QAOps integration, rigorous risk assessment, and continuous improvement initiatives.
+At LTIMindtree Partnered with AMEX GNST to deliver a modern GitHub‑standardized automation platform using GITHUB Actions, As well partnered with Computershare to launch a generative‑AI‑powered registry system, Set-up framework for upgrading legacy Selenium (Spartan Framework) to a high‑performance Playwright suite that strengthened reliability, speed, and engineering efficiency.
+
+Formerly at Lloyds Banking Group, led seven cross-functional feature teams, improving test efficiency by 15%, expanding capabilities in mobile and API testing by 20%, and reducing security vulnerabilities by 30% through QAOps integration, rigorous risk assessment, and continuous improvement initiatives.
 
 Formerly Head of QA/Test Manager at Ten Lifestyle Group, where I increased application availability from 55% to 90% and reduced manual testing by 40% by implementing an Agile delivery model with hybrid automation. Known for combining deep technical expertise in Agile, DevOps, and Waterfall QA methodologies with strategic leadership, data-driven decision-making, and a strong focus on measurable quality outcomes.
 
